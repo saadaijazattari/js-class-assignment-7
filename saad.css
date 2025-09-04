@@ -1,0 +1,148 @@
+p{
+    font-size: 19px;
+}
+#roll{
+    height: 1rem;
+    width: 29rem;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 32px;
+    margin-bottom: 2rem;
+    border: none;
+    outline: 1px solid gainsboro;
+}
+#roll:focus,
+#campus:focus {
+    outline: none;
+    border: 2px solid #28a745;   /* green border */
+    box-shadow: 0 0 8px rgba(40, 167, 69, 0.6); /* glow */
+    transition: all 0.3s ease;
+}
+
+#campus{
+    height: 1rem;
+    width: 29rem;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 23px;
+    margin-bottom: 2rem;
+    border: none;
+    outline: 1px solid gainsboro;
+}
+#submit{
+    height: 2.5rem;
+    width: 9rem;
+    background: green;
+    color: white;
+    border-radius: 5px;
+    font-size: 17px;
+    border: none;
+}
+#submit:hover{
+    background-color: #218838;
+}
+.box1{
+    background-color: #8f8989;
+    padding: 2px 38px;
+    margin-bottom: 2rem;
+}
+.words{
+    font-size: 20px;
+}
+.h1{
+    text-align: center;
+}
+.box2{
+    background-color: #8f8989;
+    padding: 20px;
+    margin-bottom: 2rem;
+}
+p{
+    color: white;
+}
+.box3{
+    background-color: #8f8989;
+    padding: 26px;
+}
+.img{
+    height: 30rem;
+    width: 30rem;
+    background-color: #787878;
+    margin: auto;
+    border-radius: 8px;
+}
+.edit_btns{
+    height: 58px;
+    width: 11rem;
+    font-size: 17px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    color: #929828;
+}
+.btn_box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 34px;
+    margin-top: 3rem;
+}
+.insert_img{
+    background-color: green;
+}
+.insert_img:hover{
+    background-color: #218838;
+}
+.change_img{
+    background-color: yellow;
+}
+.change_img:hover{
+    background-color: #DAA520;
+}
+.remove_img:hover{
+    background-color: #8B0000;
+}
+.remove_img{
+    background-color: red;
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+
+.box3 {
+    background: linear-gradient(135deg, #4e4e4e, #2c2c2c);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.img {
+    height: 25rem;
+    width: 25rem;
+    background-color: #5c5c5c;
+    margin: auto;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 3px solid #fff;
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.img:hover {
+    transform: scale(1.02);
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.5);
+}
+
+.img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* image proportionally fit hogi */
+    border-radius: 10px;
+}
